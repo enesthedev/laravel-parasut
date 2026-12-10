@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="laravel-parasut logo">
+  <title>laravel-parasut logo</title>
+  <rect width="256" height="256" rx="56" fill="#0F4C5C"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M80 60H144L176 92V116A32 32 0 0 1 144 148H112V196H80ZM112 92V116H144V92Z"/>
+  <path fill="#5EC4B6" d="M144 60V92H176Z"/>
+</svg>
